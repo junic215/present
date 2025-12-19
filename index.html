@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Exchange Race 🎁</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Setup Screen -->
+        <section id="setup-screen" class="screen active">
+            <h1 class="title">🎁 Gift Exchange Race</h1>
+            <p class="subtitle">3人のランナーのエントリーをお願いします</p>
+
+            <div class="input-group">
+                <div class="input-wrapper">
+                    <span class="player-icon">🏃‍♂️</span>
+                    <input type="text" id="player1" placeholder="名前を入力 (1)" autocomplete="off">
+                </div>
+                <div class="input-wrapper">
+                    <span class="player-icon">🏃‍♀️</span>
+                    <input type="text" id="player2" placeholder="名前を入力 (2)" autocomplete="off">
+                </div>
+                <div class="input-wrapper">
+                    <span class="player-icon">🏃</span>
+                    <input type="text" id="player3" placeholder="名前を入力 (3)" autocomplete="off">
+                </div>
+            </div>
+
+            <button id="start-btn" class="primary-btn">RACE START!</button>
+        </section>
+
+        <!-- Race Screen -->
+        <section id="race-screen" class="screen hidden">
+            <h2 class="race-status">Ready...</h2>
+            <div class="race-updates" id="race-updates"></div>
+            <div class="track-container">
+                <div class="track-lane">
+                    <div class="marker-start">start</div>
+                    <div class="runner" id="runner1">
+                        <div class="runner-avatar">🏃‍♂️</div>
+                        <div class="runner-name">Player 1</div>
+                    </div>
+                    <div class="marker-finish"></div>
+                </div>
+                <div class="track-lane">
+                    <div class="marker-start">start</div>
+                    <div class="runner" id="runner2">
+                        <div class="runner-avatar">🏃‍♀️</div>
+                        <div class="runner-name">Player 2</div>
+                    </div>
+                    <div class="marker-finish"></div>
+                </div>
+                <div class="track-lane">
+                    <div class="marker-start">start</div>
+                    <div class="runner" id="runner3">
+                        <div class="runner-avatar">🏃</div>
+                        <div class="runner-name">Player 3</div>
+                    </div>
+                    <div class="marker-finish"></div>
+                </div>
+                <div class="finish-line-img">
+                    <img src="school.png" alt="Saginuma Elementary School">
+                    <span class="finish-label">鷺沼小学校</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="result-screen" class="screen hidden">
+            <h1 class="title">🎉 Results 🎉</h1>
+            <div class="podium">
+                <div class="podium-place place-2">
+                    <div class="medal">🥈</div>
+                    <div class="winner-name" id="winner-2nd">???</div>
+                    <div class="gift-box">Gift #2</div>
+                    <div class="podium-block">2nd</div>
+                </div>
+                <div class="podium-place place-1">
+                    <div class="medal">🥇</div>
+                    <div class="wreath"></div>
+                    <div class="winner-name" id="winner-1st">???</div>
+                    <div class="gift-box">Gift #1</div>
+                    <div class="podium-block">1st</div>
+                </div>
+                <div class="podium-place place-3">
+                    <div class="medal">🥉</div>
+                    <div class="winner-name" id="winner-3rd">???</div>
+                    <div class="gift-box">Gift #3</div>
+                    <div class="podium-block">3rd</div>
+                </div>
+            </div>
+            <button id="retry-btn" class="secondary-btn">もう一度遊ぶ</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
